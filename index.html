@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RELICFOLK — Claimed, Not Collected</title>
+<meta name="description" content="2,222 ancient relic beings on Robinhood Chain. Weird forms, different materials, one lime sky. Mint TBA.">
+<meta property="og:title" content="RELICFOLK — Claimed, Not Collected">
+<meta property="og:description" content="2,222 ancient relic beings. Some old things are not dead things.">
+<meta property="og:image" content="banner.webp">
+<style>
+  :root{--bg:#0b0d07;--panel:#14170e;--ink:#f2f0e4;--muted:#a9ad97;--lime:#a8e10c;--line:#2a2f1c}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.65;overflow-x:hidden}
+  body::after{content:"";position:fixed;inset:0;pointer-events:none;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='0.6'/%3E%3C/svg%3E")}
+  #loader{position:fixed;inset:0;background:var(--bg);z-index:50;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;transition:opacity .7s}
+  #loader.done{opacity:0;pointer-events:none}
+  #loader .word{letter-spacing:.55em;font-size:15px;color:var(--lime);text-indent:.55em}
+  #loader .pct{font-size:44px}
+  #loader .bar{width:220px;height:2px;background:var(--line)}
+  #loader .bar i{display:block;height:100%;width:0;background:var(--lime);transition:width .15s}
+  .wrap{max-width:880px;margin:0 auto;padding:0 22px}
+  header{padding:110px 0 30px;text-align:center}
+  .kicker{letter-spacing:.4em;font-size:11px;color:var(--lime);text-transform:uppercase}
+  h1{font-size:clamp(52px,11vw,104px);letter-spacing:.08em;line-height:1.05;margin:18px 0 8px}
+  .tag{font-style:italic;color:var(--muted);font-size:19px}
+  .banner{margin:52px auto 0;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.55)}
+  .banner img{width:100%;display:block}
+  section{padding:84px 0}
+  h2{font-size:clamp(30px,5vw,44px);line-height:1.2;margin-bottom:22px}
+  .lead{color:var(--muted);font-size:18px;max-width:680px}
+  .lead+.lead{margin-top:16px}
+  .big-line{font-size:clamp(24px,4vw,34px);font-style:italic;text-align:center;margin-top:54px;color:var(--lime)}
+  .steps{display:grid;gap:14px;margin-top:36px}
+  .step{display:flex;align-items:center;gap:16px;border:1px solid var(--line);border-radius:14px;background:var(--panel);padding:18px 20px}
+  .step .num{width:34px;height:34px;flex:0 0 34px;border-radius:50%;border:1px solid var(--lime);color:var(--lime);display:flex;align-items:center;justify-content:center;font-size:15px}
+  .step p{flex:1}
+  .step input{width:22px;height:22px;accent-color:var(--lime);cursor:pointer}
+  .tba{border:1px dashed var(--line);background:transparent;color:var(--muted);padding:8px 18px;border-radius:999px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;cursor:not-allowed;font-family:inherit}
+  .progress{margin-top:26px;color:var(--muted)}
+  .progress b{color:var(--lime)}
+  .pbar{height:4px;background:var(--line);border-radius:99px;margin-top:10px;overflow:hidden}
+  .pbar i{display:block;height:100%;width:0;background:var(--lime);transition:width .4s}
+  form{margin-top:34px;border:1px solid var(--line);border-radius:16px;background:var(--panel);padding:28px;opacity:.35;pointer-events:none;transition:opacity .4s}
+  form.unlocked{opacity:1;pointer-events:auto}
+  form label{display:block;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin:16px 0 6px}
+  form input,form select{width:100%;background:#0d0f08;border:1px solid var(--line);border-radius:12px;color:var(--ink);padding:13px 15px;font-size:14px;font-family:inherit}
+  form button{margin-top:22px;background:var(--lime);color:#1c2408;border:none;border-radius:999px;padding:13px 34px;font-size:14px;font-weight:700;letter-spacing:.1em;cursor:pointer;font-family:inherit}
+  .note{color:var(--muted);font-size:13px;margin-top:14px}
+  details{border:1px solid var(--line);border-radius:14px;background:var(--panel);padding:20px 22px;margin-top:14px}
+  summary{cursor:pointer;font-size:18px}
+  details p{color:var(--muted);margin-top:12px}
+  footer{padding:50px 0 70px;text-align:center;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
+  footer b{color:var(--lime);letter-spacing:.3em}
+</style>
+</head>
+<body>
+<div id="loader"><div class="word">WAKING</div><div class="pct" id="pct">0%</div><div class="bar"><i id="lbar"></i></div></div>
+
+<header>
+  <div class="wrap">
+    <div class="kicker">Robinhood Chain · Mint TBA</div>
+    <h1>RELICFOLK</h1>
+    <p class="tag">Claimed, not collected.</p>
+    <div class="banner"><img src="banner.webp" alt="RELICFOLK weird relic beings on a lime-green background"></div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>Long before the lime.</h2>
+    <p class="lead">They were made, used, loved, broken, and buried. A teapot. A door. A clock. A candle. Objects held too long by too many hands pick up more than dust — they pick up the habit of being alive.</p>
+    <p class="lead">Now <b>2,222 ancient relic beings</b> are waking on Robinhood Chain. Every one a different form, a different material, a different life. No two broke the same way. No two woke in the same century.</p>
+    <p class="big-line">Some old things are not dead things.</p>
+  </div>
+</section>
+
+<section id="gtd">
+  <div class="wrap">
+    <h2>Apply for a RELICFOLK GTD spot</h2>
+    <p class="lead">Complete all steps to unlock the official form.</p>
+    <div class="steps">
+      <div class="step"><div class="num">1</div><p>Follow <b>RELICFOLK</b> on X</p><button class="tba" disabled>Follow · TBA</button><input type="checkbox" class="chk" aria-label="Step 1 done"></div>
+      <div class="step"><div class="num">2</div><p>Like and repost the pinned post</p><button class="tba" disabled>Open post · TBA</button><input type="checkbox" class="chk" aria-label="Step 2 done"></div>
+      <div class="step"><div class="num">3</div><p>Comment on the pinned post with your family — Kiln, Stone, Wax &amp; Flame, Amber &amp; Glass, Metal &amp; Bone, or The Unnamed</p><button class="tba" disabled>Open post · TBA</button><input type="checkbox" class="chk" aria-label="Step 3 done"></div>
+      <div class="step"><div class="num">4</div><p>Quote-post the lore thread</p><button class="tba" disabled>Open thread · TBA</button><input type="checkbox" class="chk" aria-label="Step 4 done"></div>
+    </div>
+    <div class="progress"><b id="count">0 / 4 steps</b> · <span id="lock">Locked</span><div class="pbar"><i id="pbar"></i></div></div>
+    <p class="note">Open each link, do the action on X, then tick the box.</p>
+    <form id="apply">
+      <label for="handle">X handle</label>
+      <input id="handle" type="text" placeholder="@yourhandle" autocomplete="off">
+      <label for="family">Your family</label>
+      <select id="family">
+        <option>Kiln</option><option>Stone</option><option>Wax &amp; Flame</option>
+        <option>Amber &amp; Glass</option><option>Metal &amp; Bone</option><option>The Unnamed</option>
+      </select>
+      <label for="wallet">Robinhood Chain address</label>
+      <input id="wallet" type="text" placeholder="0x…" autocomplete="off">
+      <button type="submit">Apply for GTD</button>
+      <p class="note" id="form-note">Prototype form — applications open when the X account goes live.</p>
+    </form>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <h2>FAQ</h2>
+    <details open>
+      <summary>What is RELICFOLK?</summary>
+      <p>RELICFOLK is a collection of 2,222 ancient relic beings on Robinhood Chain — weird forms, different materials, one lime sky. A teapot, a door, a grandfather clock, a potion bottle: objects that were buried, and woke up.</p>
+    </details>
+    <details>
+      <summary>What to expect from RELICFOLK?</summary>
+      <p>Expect the strange. Every Relicfolk is a genuinely different form — never one template in different colors. Pick the one whose cracks look like yours.</p>
+    </details>
+    <details>
+      <summary>How do I get a GTD spot?</summary>
+      <p>Complete the four unlock steps above and apply. Commenting with your family is the step that matters.</p>
+    </details>
+    <details>
+      <summary>Mint Details</summary>
+      <p>Supply: 2,222. Date/Time: TBA. Price: TBA.</p>
+    </details>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap"><b>RELICFOLK</b><br><br>Claimed, not collected. · Robinhood Chain · Mint TBA</div>
+</footer>
+
+<script>
+  (function(){
+    var pct=document.getElementById('pct'),bar=document.getElementById('lbar'),loader=document.getElementById('loader'),n=0;
+    var iv=setInterval(function(){n+=Math.ceil(Math.random()*14);if(n>=100){n=100;clearInterval(iv);setTimeout(function(){loader.classList.add('done')},250)}pct.textContent=n+'%';bar.style.width=n+'%'},90);
+    var chks=document.querySelectorAll('.chk'),count=document.getElementById('count'),lock=document.getElementById('lock'),pbar=document.getElementById('pbar'),form=document.getElementById('apply');
+    function update(){var done=0;chks.forEach(function(c){if(c.checked)done++});count.textContent=done+' / 4 steps';pbar.style.width=(done*25)+'%';var open=done===4;lock.textContent=open?'Unlocked':'Locked';form.classList.toggle('unlocked',open)}
+    chks.forEach(function(c){c.addEventListener('change',update)});update();
+    form.addEventListener('submit',function(e){e.preventDefault();document.getElementById('form-note').textContent='Prototype only — nothing was submitted. Applications open when the X account goes live.'});
+  })();
+</script>
+</body>
+</html>
