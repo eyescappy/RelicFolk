@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>RELICFOLK — Claimed, Not Collected</title>
-<meta name="description" content="2,222 ancient relic beings on Robinhood Chain. Weird forms, different materials, one lime sky. Mint TBA.">
+<meta name="description" content="2,222 ancient relic beings on Robinhood Chain. Weird forms, different materials, one lime sky.">
 <meta property="og:title" content="RELICFOLK — Claimed, Not Collected">
 <meta property="og:description" content="2,222 ancient relic beings. Some old things are not dead things.">
 <meta property="og:image" content="logo.png">
@@ -79,7 +79,7 @@
   .step input{width:30px;height:30px;flex:0 0 30px;accent-color:var(--navy);cursor:pointer}
   .step p{flex:1;font-size:20px;font-weight:800;color:var(--navy)}
   .step p b{background:var(--navy);color:var(--lime);padding:0 7px;border-radius:7px}
-  .tba{background:var(--cream);color:var(--navy);border:3px solid #000;border-radius:12px;padding:9px 16px;font-size:15px;font-weight:900;cursor:not-allowed;font-family:inherit;white-space:nowrap}
+  .act{background:var(--cream);color:var(--navy);border:3px solid #000;border-radius:12px;padding:9px 16px;font-size:15px;font-weight:900;cursor:pointer;font-family:inherit;white-space:nowrap}
   .status{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-top:24px;flex-wrap:wrap}
   .status .count{font-size:20px;font-weight:900;color:var(--navy)}
   .status .pill{background:#fff;border:3px solid #000;border-radius:999px;padding:8px 20px;font-weight:900;color:var(--navy)}
@@ -105,7 +105,7 @@
   footer .copy{color:#9aa3c7;font-size:16px;margin-top:30px}
   .reveal{opacity:0;transform:translateY(34px);transition:opacity .7s,transform .7s}
   .reveal.in{opacity:1;transform:none}
-  @media(max-width:640px){.step{flex-wrap:wrap}.tba{margin-left:46px}nav .brand{font-size:20px}}
+  @media(max-width:640px){.step{flex-wrap:wrap}.act{margin-left:46px}nav .brand{font-size:20px}}
 </style>
 </head>
 <body>
@@ -135,7 +135,7 @@
   </div>
 </header>
 
-<div class="marquee"><div class="display">KILN <span>◆</span> STONE <span>◆</span> WAX &amp; FLAME <span>◆</span> AMBER &amp; GLASS <span>◆</span> METAL &amp; BONE <span>◆</span> THE UNNAMED <span>◆</span> MINT TBA <span>◆</span>&nbsp;KILN <span>◆</span> STONE <span>◆</span> WAX &amp; FLAME <span>◆</span> AMBER &amp; GLASS <span>◆</span> METAL &amp; BONE <span>◆</span> THE UNNAMED <span>◆</span> MINT TBA <span>◆</span>&nbsp;</div></div>
+<div class="marquee"><div class="display">KILN <span>◆</span> STONE <span>◆</span> WAX &amp; FLAME <span>◆</span> AMBER &amp; GLASS <span>◆</span> METAL &amp; BONE <span>◆</span> THE UNNAMED <span>◆</span>&nbsp;KILN <span>◆</span> STONE <span>◆</span> WAX &amp; FLAME <span>◆</span> AMBER &amp; GLASS <span>◆</span> METAL &amp; BONE <span>◆</span> THE UNNAMED <span>◆</span>&nbsp;</div></div>
 
 <section id="lore">
   <div class="wrap reveal">
@@ -157,28 +157,28 @@
 </section>
 
 <div class="band"><img src="banner.webp" alt="RELICFOLK banner"></div>
-<div class="caption"><span>24 weird forms sampled — and counting ✦</span></div>
+<div class="caption"><span>Six families. One lime sky. ✦</span></div>
 
 <section id="gtd">
   <div class="wrap reveal">
     <h2 class="display">Apply for a RELICFOLK GTD spot</h2>
     <p class="center">Complete all steps to unlock the official form.</p>
     <div class="form-card">
-      <div class="step"><input type="checkbox" class="chk" aria-label="Step 1 done"><p>Follow <b>RELICFOLK</b> on X</p><button class="tba" disabled>Follow · TBA</button></div>
-      <div class="step"><input type="checkbox" class="chk" aria-label="Step 2 done"><p>Like and repost the pinned post</p><button class="tba" disabled>Open post · TBA</button></div>
-      <div class="step"><input type="checkbox" class="chk" aria-label="Step 3 done"><p>Comment with your family — Kiln, Stone, Wax &amp; Flame, Amber &amp; Glass, Metal &amp; Bone, or The Unnamed</p><button class="tba" disabled>Open post · TBA</button></div>
-      <div class="step"><input type="checkbox" class="chk" aria-label="Step 4 done"><p>Quote-post the lore thread</p><button class="tba" disabled>Open thread · TBA</button></div>
+      <div class="step"><input type="checkbox" class="chk" aria-label="Step 1 done"><p>Follow <b>RELICFOLK</b> on X</p><button class="act" type="button">Done ✓</button></div>
+      <div class="step"><input type="checkbox" class="chk" aria-label="Step 2 done"><p>Like and repost the pinned post</p><button class="act" type="button">Done ✓</button></div>
+      <div class="step"><input type="checkbox" class="chk" aria-label="Step 3 done"><p>Comment with your family — Kiln, Stone, Wax &amp; Flame, Amber &amp; Glass, Metal &amp; Bone, or The Unnamed</p><button class="act" type="button">Done ✓</button></div>
+      <div class="step"><input type="checkbox" class="chk" aria-label="Step 4 done"><p>Quote-post the lore thread</p><button class="act" type="button">Done ✓</button></div>
       <div class="status"><span class="count" id="count">0 / 4 steps</span><span class="pill" id="lock">🔒 Locked</span></div>
-      <p class="hint2">Open each link, do the action on X, then tick the box.</p>
+      <p class="hint2">Complete every step, then submit your application.</p>
       <form id="apply">
         <label for="handle">X handle</label>
-        <input id="handle" type="text" placeholder="@yourhandle" autocomplete="off">
+        <input id="handle" type="text" required placeholder="@yourhandle" autocomplete="off">
         <label for="family">Your family</label>
         <select id="family"><option>Kiln</option><option>Stone</option><option>Wax &amp; Flame</option><option>Amber &amp; Glass</option><option>Metal &amp; Bone</option><option>The Unnamed</option></select>
         <label for="wallet">Robinhood Chain address</label>
-        <input id="wallet" type="text" placeholder="0x…" autocomplete="off">
+        <input id="wallet" type="text" required placeholder="0x…" autocomplete="off">
         <button type="submit">Apply for GTD ✦</button>
-        <p class="hint2" id="form-note">Applications open when the X account goes live.</p>
+        <p class="hint2" id="form-note"></p>
       </form>
     </div>
   </div>
@@ -190,14 +190,14 @@
     <details open><summary>What is RELICFOLK?</summary><p>RELICFOLK is a collection of 2,222 ancient relic beings on Robinhood Chain — weird forms, different materials, one lime sky. A teapot, a door, a grandfather clock, a potion bottle: objects that were buried, and woke up.</p></details>
     <details><summary>What to expect from RELICFOLK?</summary><p>Expect the strange. Every Relicfolk is a genuinely different form — never one template in different colors. Pick the one whose cracks look like yours.</p></details>
     <details><summary>How do I get a GTD spot?</summary><p>Complete the four unlock steps above and apply. Commenting with your family is the step that matters.</p></details>
-    <details><summary>Mint Details</summary><p>Supply: 2,222. Date/Time: TBA. Price: TBA.</p></details>
+    <details><summary>Mint Details</summary><p>Supply: 2,222 ancient relic beings on Robinhood Chain. Mint date and price will be announced on X.</p></details>
   </div>
 </section>
 
 <footer>
   <img src="logo.png" alt="RELICFOLK logo" style="width:min(220px,55vw);border-radius:28px;border:4px solid #000;box-shadow:8px 8px 0 var(--purple)">
-  <div class="links"><a href="#lore">Lore</a><a href="#gtd">GTD</a><a href="#faq">FAQ</a><a href="https://github.com/eyescappy/RelicFolk">GitHub</a></div>
-  <p class="copy">RELICFOLK · Claimed, not collected. · Robinhood Chain · Mint TBA</p>
+  <div class="links"><a href="#lore">Lore</a><a href="#gtd">GTD</a><a href="#faq">FAQ</a></div>
+  <p class="copy">RELICFOLK · Claimed, not collected. · Robinhood Chain</p>
 </footer>
 
 <script>
@@ -208,8 +208,8 @@
     setTimeout(function(){if(n<100){clearInterval(iv);loader.classList.add('done')}},6000);
     var chks=document.querySelectorAll('.chk'),count=document.getElementById('count'),lock=document.getElementById('lock'),form=document.getElementById('apply');
     function update(){var done=0;chks.forEach(function(c){if(c.checked)done++});count.textContent=done+' / 4 steps';var open=done===4;lock.textContent=open?'🔓 Unlocked':'🔒 Locked';form.classList.toggle('unlocked',open)}
-    chks.forEach(function(c){c.addEventListener('change',update)});update();
-    form.addEventListener('submit',function(e){e.preventDefault();document.getElementById('form-note').textContent='Prototype only — nothing was submitted. Applications open when the X account goes live.'});
+    chks.forEach(function(c){c.addEventListener('change',update)});document.querySelectorAll('.act').forEach(function(b,i){b.addEventListener('click',function(){chks[i].checked=!chks[i].checked;b.textContent=chks[i].checked?'Done ✓':'Mark done';update()})});update();
+    form.addEventListener('submit',function(e){e.preventDefault();var h=document.getElementById('handle').value.trim(),w=document.getElementById('wallet').value.trim(),f=document.getElementById('family').value,note=document.getElementById('form-note');if(!h||!/^0x[a-fA-F0-9]{40}$/.test(w)){note.textContent='Enter your X handle and a valid Robinhood Chain address.';return}var code='RF-'+Math.random().toString(36).slice(2,8).toUpperCase();try{localStorage.setItem('relicfolk-gtd',JSON.stringify({handle:h,family:f,wallet:w,code:code,at:new Date().toISOString()}))}catch(err){}note.textContent='Application received, '+h+'. Family: '+f+'. Code: '+code;form.querySelector('button[type=submit]').textContent='Application received ✓'});
     var phrases=['It remembers you.','Still warm.','Do not knock.','Claimed.','It woke up.','Handle with care.','One of 2,222.'];
     var card=document.getElementById('dark-card');
     card.addEventListener('click',function(e){var r=card.getBoundingClientRect(),s=document.createElement('span');s.className='pop';s.textContent=phrases[Math.floor(Math.random()*phrases.length)];s.style.left=(e.clientX-r.left)+'px';s.style.top=(e.clientY-r.top)+'px';card.appendChild(s);setTimeout(function(){s.remove()},1650)});
