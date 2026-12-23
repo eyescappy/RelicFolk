@@ -116,6 +116,17 @@
   .chapter h3{color:var(--cyan);font-size:30px;line-height:1.1}
   .chapter p{color:var(--cream);font-size:19px;margin-top:10px}
   @media(max-width:640px){.chapter{flex-direction:column}}
+
+  .family img{width:100%;border:3px solid #000;border-radius:18px;display:block;margin-top:18px;box-shadow:6px 6px 0 var(--navy)}
+  .spoilers{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px;margin-top:44px}
+  .spoiler{position:relative;border:4px solid #000;border-radius:24px;overflow:hidden;box-shadow:8px 8px 0 var(--purple);cursor:pointer;background:var(--navy)}
+  .spoiler img{width:100%;display:block;filter:blur(18px) saturate(1.4);transform:scale(1.12);transition:filter .6s,transform .6s}
+  .spoiler.open img{filter:none;transform:none}
+  .spoiler .veil{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;color:var(--cream);text-align:center;padding:20px;transition:opacity .4s}
+  .spoiler.open .veil{opacity:0;pointer-events:none}
+  .spoiler .veil b{font-size:26px;text-shadow:3px 3px 0 #000}
+  .spoiler .veil span{background:var(--lime);color:var(--navy);font-weight:900;padding:7px 16px;border:3px solid #000;border-radius:999px}
+  .spoiler figcaption{background:var(--cream);color:var(--navy);font-weight:900;font-size:18px;padding:14px 18px;border-top:3px solid #000}
   .reveal{opacity:0;transform:translateY(34px);transition:opacity .7s,transform .7s}
   .reveal.in{opacity:1;transform:none}
   @media(max-width:640px){.step{flex-wrap:wrap}.act{margin-left:46px}nav .brand{font-size:20px}}
@@ -175,12 +186,12 @@
     <h2 class="display">What they are made of.<br>And why.</h2>
     <p class="lead">No Relicfolk was born. Every one was made by human hands, used until it broke, then left somewhere dark. What it was made of decides what it remembers — and what it became when it woke.</p>
     <div class="families">
-      <article class="family"><span class="tag">Kiln</span><h3 class="display">Born in fire</h3><p><b>Made of:</b> porcelain, clay, ceramic — teapots, vases, masks, tiles.</p><p><b>Why they woke:</b> fire never fully leaves clay. Kiln folk carry the heat of the oven that made them, and every crack is a year somebody loved them, dropped them, or glued them back together.</p></article>
-      <article class="family"><span class="tag">Stone</span><h3 class="display">Older than houses</h3><p><b>Made of:</b> carved stone, statues, gargoyles, doorsteps, gravestones.</p><p><b>Why they woke:</b> stone remembers slowly. Stone folk watched doors open and close for a hundred years without moving. When the lime sky came, they finally stood up.</p></article>
-      <article class="family"><span class="tag">Wax &amp; Flame</span><h3 class="display">They burned for others</h3><p><b>Made of:</b> candle wax, lanterns, matches, oil lamps.</p><p><b>Why they woke:</b> they gave light until they melted. Wax folk are soft because they spent their whole lives burning for somebody else — now the flame is theirs.</p></article>
-      <article class="family"><span class="tag">Amber &amp; Glass</span><h3 class="display">Time, trapped inside</h3><p><b>Made of:</b> amber resin, potion bottles, mirrors, fishbowls, hourglasses.</p><p><b>Why they woke:</b> glass and amber trap things — insects, reflections, sand, spells. Amber folk woke with something still living inside them, and they refuse to say what.</p></article>
-      <article class="family"><span class="tag">Metal &amp; Bone</span><h3 class="display">Built to last forever</h3><p><b>Made of:</b> iron helms, brass clockwork, keys, bells, chess pieces, bone.</p><p><b>Why they woke:</b> metal was made to outlive its maker, and it did. Metal folk tick, ring and creak — every sound is a memory of a hand that no longer exists.</p></article>
-      <article class="family"><span class="tag">The Unnamed</span><h3 class="display">Nobody knows</h3><p><b>Made of:</b> doors that open nowhere, deflated balloons, TVs showing static, things with no name.</p><p><b>Why they woke:</b> nobody can explain them, and that is exactly why they are the rarest. The Unnamed were never supposed to exist. They woke up anyway.</p></article>
+      <article class="family"><span class="tag">Kiln</span><img src="assets-kiln.webp" alt="Kiln Relicfolk" loading="lazy"><h3 class="display">Born in fire</h3><p><b>Made of:</b> porcelain, clay, ceramic — teapots, vases, masks, tiles.</p><p><b>Why they woke:</b> fire never fully leaves clay. Kiln folk carry the heat of the oven that made them, and every crack is a year somebody loved them, dropped them, or glued them back together.</p></article>
+      <article class="family"><span class="tag">Stone</span><img src="assets-stone.webp" alt="Stone Relicfolk" loading="lazy"><h3 class="display">Older than houses</h3><p><b>Made of:</b> carved stone, statues, gargoyles, doorsteps, gravestones.</p><p><b>Why they woke:</b> stone remembers slowly. Stone folk watched doors open and close for a hundred years without moving. When the lime sky came, they finally stood up.</p></article>
+      <article class="family"><span class="tag">Wax &amp; Flame</span><img src="assets-wax.webp" alt="Wax &amp; Flame Relicfolk" loading="lazy"><h3 class="display">They burned for others</h3><p><b>Made of:</b> candle wax, lanterns, matches, oil lamps.</p><p><b>Why they woke:</b> they gave light until they melted. Wax folk are soft because they spent their whole lives burning for somebody else — now the flame is theirs.</p></article>
+      <article class="family"><span class="tag">Amber &amp; Glass</span><img src="assets-amber.webp" alt="Amber &amp; Glass Relicfolk" loading="lazy"><h3 class="display">Time, trapped inside</h3><p><b>Made of:</b> amber resin, potion bottles, mirrors, fishbowls, hourglasses.</p><p><b>Why they woke:</b> glass and amber trap things — insects, reflections, sand, spells. Amber folk woke with something still living inside them, and they refuse to say what.</p></article>
+      <article class="family"><span class="tag">Metal &amp; Bone</span><img src="assets-metal.webp" alt="Metal &amp; Bone Relicfolk" loading="lazy"><h3 class="display">Built to last forever</h3><p><b>Made of:</b> iron helms, brass clockwork, keys, bells, chess pieces, bone.</p><p><b>Why they woke:</b> metal was made to outlive its maker, and it did. Metal folk tick, ring and creak — every sound is a memory of a hand that no longer exists.</p></article>
+      <article class="family"><span class="tag">The Unnamed</span><img src="assets-unnamed.webp" alt="The Unnamed Relicfolk" loading="lazy"><h3 class="display">Nobody knows</h3><p><b>Made of:</b> doors that open nowhere, deflated balloons, TVs showing static, things with no name.</p><p><b>Why they woke:</b> nobody can explain them, and that is exactly why they are the rarest. The Unnamed were never supposed to exist. They woke up anyway.</p></article>
     </div>
   </div>
 </section>
@@ -195,6 +206,21 @@
       <article class="chapter"><div class="no display">1</div><div><h3 class="display">What the Ground Kept</h3><p>For centuries, people buried what they broke. Teapots in gardens. Statues under floors. Candles in drawers. The ground kept everything — and kept it listening.</p></div></article>
       <article class="chapter"><div class="no display">2</div><div><h3 class="display">The Slow Waking</h3><p>Then the sky over the Hood turned lime. Nobody knows why. But buried things felt it first: cracks glowed, keyholes opened, static learned to speak. 2,222 of them woke up.</p></div></article>
       <article class="chapter"><div class="no display">3</div><div><h3 class="display">Claimed, Not Collected</h3><p>Relicfolk do not choose owners. They choose witnesses — people who recognise their own cracks in an old object. That is why you do not collect a Relicfolk. You claim the one that was already yours.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section id="spoilers" style="padding-top:0">
+  <div class="wrap reveal">
+    <h2 class="display">Spoilers.<br>Tap if you dare.</h2>
+    <p class="lead">Six of the 2,222, sleeping behind the blur. Tap one to wake it. The rest stay buried until mint.</p>
+    <div class="spoilers">
+      <figure class="spoiler"><img src="assets-spoiler1.webp" alt="Spoiler Relicfolk" loading="lazy"><div class="veil"><b class="display">???</b><span>Tap to reveal</span></div><figcaption>The Door — it opens nowhere. Yet.</figcaption></figure>
+      <figure class="spoiler"><img src="assets-spoiler2.webp" alt="Spoiler Relicfolk" loading="lazy"><div class="veil"><b class="display">???</b><span>Tap to reveal</span></div><figcaption>The Mushroom Lamp — it lights the underground.</figcaption></figure>
+      <figure class="spoiler"><img src="assets-spoiler3.webp" alt="Spoiler Relicfolk" loading="lazy"><div class="veil"><b class="display">???</b><span>Tap to reveal</span></div><figcaption>The Fishbowl — something still swims inside.</figcaption></figure>
+      <figure class="spoiler"><img src="assets-spoiler4.webp" alt="Spoiler Relicfolk" loading="lazy"><div class="veil"><b class="display">???</b><span>Tap to reveal</span></div><figcaption>The Camera — it photographed its own burial.</figcaption></figure>
+      <figure class="spoiler"><img src="assets-spoiler5.webp" alt="Spoiler Relicfolk" loading="lazy"><div class="veil"><b class="display">???</b><span>Tap to reveal</span></div><figcaption>The Chest — nobody has opened it twice.</figcaption></figure>
+      <figure class="spoiler"><img src="assets-spoiler6.webp" alt="Spoiler Relicfolk" loading="lazy"><div class="veil"><b class="display">???</b><span>Tap to reveal</span></div><figcaption>The Ice Cream — melting for a hundred years.</figcaption></figure>
     </div>
   </div>
 </section>
@@ -235,7 +261,7 @@
 
 <footer>
   <img src="logo.png" alt="RELICFOLK logo" style="width:min(220px,55vw);border-radius:28px;border:4px solid #000;box-shadow:8px 8px 0 var(--purple)">
-  <div class="links"><a href="#lore">Lore</a><a href="#families">Families</a><a href="#story">Story</a><a href="#gtd">GTD</a><a href="#faq">FAQ</a></div>
+  <div class="links"><a href="#lore">Lore</a><a href="#families">Families</a><a href="#story">Story</a><a href="#spoilers">Spoilers</a><a href="#gtd">GTD</a><a href="#faq">FAQ</a></div>
   <p class="copy">RELICFOLK · Claimed, not collected. · Robinhood Chain</p>
 </footer>
 
@@ -253,7 +279,7 @@
     var card=document.getElementById('dark-card');
     card.addEventListener('click',function(e){var r=card.getBoundingClientRect(),s=document.createElement('span');s.className='pop';s.textContent=phrases[Math.floor(Math.random()*phrases.length)];s.style.left=(e.clientX-r.left)+'px';s.style.top=(e.clientY-r.top)+'px';card.appendChild(s);setTimeout(function(){s.remove()},1650)});
     var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting)en.target.classList.add('in')})},{threshold:.12});
-    document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+    document.querySelectorAll('.spoiler').forEach(function(s){s.addEventListener('click',function(){s.classList.toggle('open')})});document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
   })();
 </script>
 </body>
