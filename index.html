@@ -103,6 +103,19 @@
   footer .links{display:flex;justify-content:center;gap:34px;flex-wrap:wrap;margin-top:30px}
   footer .links a{color:var(--lime);font-weight:900;font-size:20px;text-decoration:none}
   footer .copy{color:#9aa3c7;font-size:16px;margin-top:30px}
+
+  .families{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:22px;margin-top:44px}
+  .family{background:var(--cream);border:4px solid #000;border-radius:24px;box-shadow:8px 8px 0 var(--purple);padding:28px}
+  .family .tag{display:inline-block;background:var(--navy);color:var(--lime);font-weight:900;font-size:13px;letter-spacing:.14em;text-transform:uppercase;padding:6px 13px;border-radius:999px;border:2px solid #000}
+  .family h3{font-size:30px;color:var(--navy);margin-top:16px;line-height:1.1}
+  .family p{color:#232a52;font-size:18px;margin-top:12px}
+  .family p b{color:var(--navy)}
+  .chapters{display:grid;gap:22px;margin-top:44px}
+  .chapter{display:flex;gap:22px;background:var(--navy);border:4px solid #000;border-radius:24px;box-shadow:8px 8px 0 var(--purple);padding:30px;align-items:flex-start}
+  .chapter .no{flex:0 0 auto;width:58px;height:58px;border-radius:50%;background:var(--lime);border:3px solid #000;color:var(--navy);display:flex;align-items:center;justify-content:center;font-size:24px}
+  .chapter h3{color:var(--cyan);font-size:30px;line-height:1.1}
+  .chapter p{color:var(--cream);font-size:19px;margin-top:10px}
+  @media(max-width:640px){.chapter{flex-direction:column}}
   .reveal{opacity:0;transform:translateY(34px);transition:opacity .7s,transform .7s}
   .reveal.in{opacity:1;transform:none}
   @media(max-width:640px){.step{flex-wrap:wrap}.act{margin-left:46px}nav .brand{font-size:20px}}
@@ -156,9 +169,35 @@
   </div>
 </section>
 
+
+<section id="families" style="padding-top:0">
+  <div class="wrap reveal">
+    <h2 class="display">What they are made of.<br>And why.</h2>
+    <p class="lead">No Relicfolk was born. Every one was made by human hands, used until it broke, then left somewhere dark. What it was made of decides what it remembers — and what it became when it woke.</p>
+    <div class="families">
+      <article class="family"><span class="tag">Kiln</span><h3 class="display">Born in fire</h3><p><b>Made of:</b> porcelain, clay, ceramic — teapots, vases, masks, tiles.</p><p><b>Why they woke:</b> fire never fully leaves clay. Kiln folk carry the heat of the oven that made them, and every crack is a year somebody loved them, dropped them, or glued them back together.</p></article>
+      <article class="family"><span class="tag">Stone</span><h3 class="display">Older than houses</h3><p><b>Made of:</b> carved stone, statues, gargoyles, doorsteps, gravestones.</p><p><b>Why they woke:</b> stone remembers slowly. Stone folk watched doors open and close for a hundred years without moving. When the lime sky came, they finally stood up.</p></article>
+      <article class="family"><span class="tag">Wax &amp; Flame</span><h3 class="display">They burned for others</h3><p><b>Made of:</b> candle wax, lanterns, matches, oil lamps.</p><p><b>Why they woke:</b> they gave light until they melted. Wax folk are soft because they spent their whole lives burning for somebody else — now the flame is theirs.</p></article>
+      <article class="family"><span class="tag">Amber &amp; Glass</span><h3 class="display">Time, trapped inside</h3><p><b>Made of:</b> amber resin, potion bottles, mirrors, fishbowls, hourglasses.</p><p><b>Why they woke:</b> glass and amber trap things — insects, reflections, sand, spells. Amber folk woke with something still living inside them, and they refuse to say what.</p></article>
+      <article class="family"><span class="tag">Metal &amp; Bone</span><h3 class="display">Built to last forever</h3><p><b>Made of:</b> iron helms, brass clockwork, keys, bells, chess pieces, bone.</p><p><b>Why they woke:</b> metal was made to outlive its maker, and it did. Metal folk tick, ring and creak — every sound is a memory of a hand that no longer exists.</p></article>
+      <article class="family"><span class="tag">The Unnamed</span><h3 class="display">Nobody knows</h3><p><b>Made of:</b> doors that open nowhere, deflated balloons, TVs showing static, things with no name.</p><p><b>Why they woke:</b> nobody can explain them, and that is exactly why they are the rarest. The Unnamed were never supposed to exist. They woke up anyway.</p></article>
+    </div>
+  </div>
+</section>
 <div class="band"><img src="banner.webp" alt="RELICFOLK banner"></div>
 <div class="caption"><span>Six families. One lime sky. ✦</span></div>
 
+
+<section id="story" style="padding-top:0">
+  <div class="wrap reveal">
+    <h2 class="display">The story</h2>
+    <div class="chapters">
+      <article class="chapter"><div class="no display">1</div><div><h3 class="display">What the Ground Kept</h3><p>For centuries, people buried what they broke. Teapots in gardens. Statues under floors. Candles in drawers. The ground kept everything — and kept it listening.</p></div></article>
+      <article class="chapter"><div class="no display">2</div><div><h3 class="display">The Slow Waking</h3><p>Then the sky over the Hood turned lime. Nobody knows why. But buried things felt it first: cracks glowed, keyholes opened, static learned to speak. 2,222 of them woke up.</p></div></article>
+      <article class="chapter"><div class="no display">3</div><div><h3 class="display">Claimed, Not Collected</h3><p>Relicfolk do not choose owners. They choose witnesses — people who recognise their own cracks in an old object. That is why you do not collect a Relicfolk. You claim the one that was already yours.</p></div></article>
+    </div>
+  </div>
+</section>
 <section id="gtd">
   <div class="wrap reveal">
     <h2 class="display">Apply for a RELICFOLK GTD spot</h2>
@@ -196,7 +235,7 @@
 
 <footer>
   <img src="logo.png" alt="RELICFOLK logo" style="width:min(220px,55vw);border-radius:28px;border:4px solid #000;box-shadow:8px 8px 0 var(--purple)">
-  <div class="links"><a href="#lore">Lore</a><a href="#gtd">GTD</a><a href="#faq">FAQ</a></div>
+  <div class="links"><a href="#lore">Lore</a><a href="#families">Families</a><a href="#story">Story</a><a href="#gtd">GTD</a><a href="#faq">FAQ</a></div>
   <p class="copy">RELICFOLK · Claimed, not collected. · Robinhood Chain</p>
 </footer>
 
