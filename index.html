@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>RELICFOLK — Claimed, Not Collected</title>
-<meta name="description" content="2,222 ancient relic beings on Robinhood Chain. Weird forms, different materials, one lime sky.">
+<meta name="description" content="2,222 ancient relic beings on Ink. Weird forms, different materials, one purple sky.">
 <meta property="og:title" content="RELICFOLK — Claimed, Not Collected">
 <meta property="og:description" content="2,222 ancient relic beings. Some old things are not dead things.">
 <meta property="og:image" content="logo.png">
@@ -150,7 +150,7 @@
   <div class="wrap">
     <h1 class="display">RELICFOLK</h1>
     <p class="sub">Claimed, not collected.</p>
-    <p class="hero-p"><b>2,222 ancient relic beings</b> on Robinhood Chain. Weird forms, different materials, one lime sky. A teapot, a door, a grandfather clock, a potion bottle — objects that were buried, and woke up.</p><p class="hero-p"><b>Mint 25 December 2026 · 0.000065 ETH</b></p>
+    <p class="hero-p"><b>2,222 ancient relic beings</b> on Ink. Weird forms, different materials, one purple sky. A teapot, a door, a grandfather clock, a potion bottle — objects that were buried, and woke up.</p><p class="hero-p"><b>Mint 25 December 2026 · 0.000065 ETH</b></p>
     <div class="btns">
       <a class="btn primary" href="#gtd">Apply for GTD</a>
       <a class="btn secondary" href="#lore">Read the lore</a>
@@ -196,7 +196,7 @@
   </div>
 </section>
 <div class="band"><img src="banner.webp" alt="RELICFOLK banner"></div>
-<div class="caption"><span>Six families. One lime sky. ✦</span></div>
+<div class="caption"><span>Six families. One purple sky. ✦</span></div>
 
 
 <section id="story" style="padding-top:0">
@@ -240,7 +240,7 @@
         <input id="handle" type="text" required placeholder="@yourhandle" autocomplete="off">
         <label for="family">Your family</label>
         <select id="family"><option>Kiln</option><option>Stone</option><option>Wax &amp; Flame</option><option>Amber &amp; Glass</option><option>Metal &amp; Bone</option><option>The Unnamed</option></select>
-        <label for="wallet">Robinhood Chain address</label>
+        <label for="wallet">Ink address</label>
         <input id="wallet" type="text" required placeholder="0x…" autocomplete="off">
         <button type="submit">Enter via X reply ✦</button>
         <p class="hint2" id="form-note"></p>
@@ -252,17 +252,17 @@
 <section id="faq" style="padding-top:0">
   <div class="wrap reveal">
     <h2 class="display">FAQ</h2>
-    <details open><summary>What is RELICFOLK?</summary><p>RELICFOLK is a collection of 2,222 ancient relic beings on Robinhood Chain — weird forms, different materials, one lime sky. A teapot, a door, a grandfather clock, a potion bottle: objects that were buried, and woke up.</p></details>
+    <details open><summary>What is RELICFOLK?</summary><p>RELICFOLK is a collection of 2,222 ancient relic beings on Ink — weird forms, different materials, one purple sky. A teapot, a door, a grandfather clock, a potion bottle: objects that were buried, and woke up.</p></details>
     <details><summary>What to expect from RELICFOLK?</summary><p>Expect the strange. Every Relicfolk is a genuinely different form — never one template in different colors. Pick the one whose cracks look like yours.</p></details>
     <details><summary>How do I get a GTD spot?</summary><p>Complete the four unlock steps above and apply. Commenting with your family is the step that matters.</p></details>
-    <details><summary>Mint Details</summary><p>Supply: 2,222 ancient relic beings on Robinhood Chain. Mint: 25 December 2026. Price: 0.000065 ETH.</p></details>
+    <details><summary>Mint Details</summary><p>Supply: 2,222 ancient relic beings on Ink. Mint: 25 December 2026. Price: 0.000065 ETH.</p></details>
   </div>
 </section>
 
 <footer>
   <img src="logo.png" alt="RELICFOLK logo" style="width:min(220px,55vw);border-radius:28px;border:4px solid #000;box-shadow:8px 8px 0 var(--purple)">
   <div class="links"><a href="#lore">Lore</a><a href="#families">Families</a><a href="#story">Story</a><a href="#spoilers">Spoilers</a><a href="https://x.com/RelicFolkClub" target="_blank" rel="noopener">X</a><a href="#gtd">GTD</a><a href="#faq">FAQ</a></div>
-  <p class="copy">RELICFOLK · Claimed, not collected. · Robinhood Chain</p>
+  <p class="copy">RELICFOLK · Claimed, not collected. · Ink</p>
 </footer>
 
 <script>
@@ -274,7 +274,7 @@
     var chks=document.querySelectorAll('.chk'),count=document.getElementById('count'),lock=document.getElementById('lock'),form=document.getElementById('apply');
     function update(){var done=0;chks.forEach(function(c){if(c.checked)done++});count.textContent=done+' / 4 steps';var open=done===4;lock.textContent=open?'🔓 Unlocked':'🔒 Locked';form.classList.toggle('unlocked',open)}
     chks.forEach(function(c){c.addEventListener('change',update)});document.querySelectorAll('button.act').forEach(function(b,i){b.addEventListener('click',function(){chks[i].checked=!chks[i].checked;b.textContent=chks[i].checked?'Done ✓':'Mark done';update()})});update();
-    form.addEventListener('submit',function(e){e.preventDefault();var h=document.getElementById('handle').value.trim(),w=document.getElementById('wallet').value.trim(),f=document.getElementById('family').value,note=document.getElementById('form-note');if(!h||!/^0x[a-fA-F0-9]{40}$/.test(w)){note.textContent='Enter your X handle and a valid Robinhood Chain address.';return}var text='Claimed by the '+f+'.\n'+w;window.open('https://x.com/intent/tweet?in_reply_to=2135771238811512929&text='+encodeURIComponent(text),'_blank');note.textContent='Post that reply to enter. Entries are verified against the replies, follows, likes and reposts before the GTD list is finalized. No reply, no spot.';form.querySelector('button[type=submit]').textContent='Reply opened on X ✓'});
+    form.addEventListener('submit',function(e){e.preventDefault();var h=document.getElementById('handle').value.trim(),w=document.getElementById('wallet').value.trim(),f=document.getElementById('family').value,note=document.getElementById('form-note');if(!h||!/^0x[a-fA-F0-9]{40}$/.test(w)){note.textContent='Enter your X handle and a valid Ink address.';return}var text='Claimed by the '+f+'.\n'+w;window.open('https://x.com/intent/tweet?in_reply_to=2135771238811512929&text='+encodeURIComponent(text),'_blank');note.textContent='Post that reply to enter. Entries are verified against the replies, follows, likes and reposts before the GTD list is finalized. No reply, no spot.';form.querySelector('button[type=submit]').textContent='Reply opened on X ✓'});
     var phrases=['It remembers you.','Still warm.','Do not knock.','Claimed.','It woke up.','Handle with care.','One of 2,222.'];
     var card=document.getElementById('dark-card');
     card.addEventListener('click',function(e){var r=card.getBoundingClientRect(),s=document.createElement('span');s.className='pop';s.textContent=phrases[Math.floor(Math.random()*phrases.length)];s.style.left=(e.clientX-r.left)+'px';s.style.top=(e.clientY-r.top)+'px';card.appendChild(s);setTimeout(function(){s.remove()},1650)});
