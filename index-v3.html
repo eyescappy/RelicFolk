@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RELICFOLK — Claimed, Not Collected</title>
+<meta name="description" content="1,111 ancient relic beings on Ink. Weird forms, different materials, one purple sky. Mint 24 December 2026 · 15:30 UTC · 0.000065 ETH">
+<link rel="icon" type="image/png" href="logo.png">
+<meta property="og:title" content="RELICFOLK — Claimed, Not Collected">
+<meta property="og:description" content="1,111 ancient relic beings on Ink. Mint 24 December 2026 · 15:30 UTC · 0.000065 ETH">
+<meta property="og:image" content="banner-purple.png">
+<style>
+:root{--bg:#0d0518;--bg2:#170a2b;--panel:#1e0f38;--panel2:#2a1450;--line:#452578;--violet:#8b5cff;--violet2:#b388ff;--lav:#d6c2ff;--cream:#f7f0ff;--muted:#b3a0d6;--lime:#c6ff4d;--pink:#ff7ad9}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{background:var(--bg);color:var(--cream);font-family:"Segoe UI",system-ui,Arial,sans-serif;line-height:1.6;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E")}
+a{color:inherit;text-decoration:none}.wrap{max-width:1200px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);background:rgba(13,5,24,.82);border-bottom:1px solid var(--line)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;padding:13px 0;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:.16em}.brand img{width:42px;height:42px;border-radius:11px;border:1px solid var(--line);box-shadow:0 0 24px rgba(139,92,255,.5)}
+.nav-links{display:flex;gap:24px;font-size:14px;color:var(--muted)}.nav-links a:hover{color:#fff}
+.btn{display:inline-block;padding:13px 26px;border-radius:999px;font-weight:800;border:1px solid var(--violet);transition:.2s;cursor:pointer;background:transparent;color:var(--lav);font-size:16px}
+.btn-solid{background:linear-gradient(135deg,var(--violet),#6d28ff);color:#fff;box-shadow:0 10px 34px rgba(139,92,255,.5)}.btn-solid:hover{transform:translateY(-2px);box-shadow:0 16px 42px rgba(139,92,255,.65)}
+.btn-ghost:hover{background:var(--panel)}
+/* HERO */
+.hero{position:relative;padding:84px 0 56px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:-40% -20%;background:radial-gradient(600px 420px at 82% 18%,rgba(139,92,255,.5),transparent 65%),radial-gradient(520px 380px at 8% 30%,rgba(255,122,217,.22),transparent 65%),radial-gradient(700px 500px at 50% 110%,rgba(72,20,160,.55),transparent 70%);animation:aurora 9s ease-in-out infinite alternate}
+@keyframes aurora{from{transform:translate3d(-2%,-1%,0) scale(1)}to{transform:translate3d(2%,2%,0) scale(1.06)}}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.08fr .92fr;gap:52px;align-items:center}
+.badge{display:inline-flex;align-items:center;gap:9px;padding:8px 17px;border:1px solid var(--line);border-radius:999px;background:rgba(30,15,56,.8);font-size:13px;color:var(--lav);letter-spacing:.04em}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--lime);box-shadow:0 0 14px var(--lime);animation:pulse 1.6s infinite}@keyframes pulse{50%{opacity:.3}}
+h1{font-size:clamp(46px,7.4vw,88px);line-height:1.0;font-weight:900;letter-spacing:-.02em;margin:24px 0}
+h1 .grad{background:linear-gradient(92deg,var(--lav),var(--violet2),var(--pink),var(--lav));background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 5s linear infinite}
+@keyframes shine{to{background-position:220% 0}}
+.hero p{color:var(--muted);font-size:19px;max-width:580px}.hero p b{color:var(--cream)}
+.hero-cta{display:flex;gap:14px;margin-top:32px;flex-wrap:wrap}
+.hero-meta{margin-top:22px;color:var(--lav);font-family:"Courier New",monospace;font-size:14px;letter-spacing:.06em}
+.float-stage{position:relative;min-height:520px}
+.f-card{position:absolute;border-radius:22px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 70px rgba(0,0,0,.55),0 0 44px rgba(139,92,255,.35);animation:floaty 6s ease-in-out infinite}
+.f-card img{width:100%;height:100%;object-fit:cover;display:block}
+.f1{width:62%;aspect-ratio:1;left:4%;top:2%;z-index:3}
+.f2{width:46%;aspect-ratio:1;right:0;top:26%;z-index:2;animation-delay:-2s}
+.f3{width:42%;aspect-ratio:1;left:16%;bottom:0;z-index:4;animation-delay:-4s}
+@keyframes floaty{0%,100%{transform:translateY(0) rotate(var(--r,0deg))}50%{transform:translateY(-16px) rotate(var(--r,0deg))}}
+.f1{--r:-2deg}.f2{--r:3deg}.f3{--r:-3deg}
+.f-tag{position:absolute;z-index:5;background:rgba(13,5,24,.86);border:1px solid var(--violet);color:var(--lav);padding:8px 14px;border-radius:999px;font-size:13px;font-weight:800;backdrop-filter:blur(8px)}
+.t1{right:6%;top:6%}.t2{left:0;bottom:16%}
+.marquee{position:relative;border-block:1px solid var(--line);background:linear-gradient(90deg,#24104a,#3a1670,#24104a);overflow:hidden;padding:14px 0;transform:rotate(-.6deg) scale(1.02)}
+.marquee-track{display:flex;gap:34px;white-space:nowrap;font-weight:900;letter-spacing:.14em;color:var(--lav);animation:scroll 26s linear infinite;width:max-content}
+@keyframes scroll{to{transform:translateX(-50%)}}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;padding:56px 0 66px}
+.stat{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:20px;padding:26px;position:relative;overflow:hidden}
+.stat::after{content:"";position:absolute;inset:auto -30% -70% -30%;height:120px;background:radial-gradient(closest-side,rgba(139,92,255,.45),transparent)}
+.stat b{display:block;font-size:clamp(28px,3.4vw,38px);color:#fff;position:relative;z-index:1}.stat span{color:var(--muted);font-size:14px;position:relative;z-index:1}
+section{padding:76px 0;border-top:1px solid rgba(69,37,120,.55)}
+.sec-tag{color:var(--violet2);font-family:"Courier New",monospace;font-size:15px;letter-spacing:.16em}
+h2{font-size:clamp(33px,4.8vw,54px);font-weight:900;margin:12px 0 16px;letter-spacing:-.01em;line-height:1.08}
+.lead{color:var(--muted);font-size:18px;max-width:780px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:38px}
+.card{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:22px;padding:28px;transition:.25s}
+.card:hover{transform:translateY(-5px);border-color:var(--violet);box-shadow:0 22px 48px rgba(0,0,0,.45),0 0 30px rgba(139,92,255,.25)}
+.card h3{font-size:22px;margin-bottom:10px}.card p{color:var(--muted)}
+.num{color:var(--violet2);font-family:"Courier New",monospace;font-size:14px;letter-spacing:.12em}
+.banner-band{margin-top:38px;border-radius:24px;overflow:hidden;border:1px solid var(--line);box-shadow:0 26px 60px rgba(0,0,0,.5)}
+.banner-band img{width:100%;display:block;aspect-ratio:3/1;object-fit:cover}
+/* GALLERY */
+.gallery{display:grid;grid-template-columns:repeat(5,1fr);gap:13px;margin-top:38px}
+.g-item{position:relative;border-radius:18px;overflow:hidden;border:1px solid var(--line);cursor:zoom-in;background:var(--panel)}
+.g-item img{width:100%;aspect-ratio:1;object-fit:cover;display:block;transition:.35s}
+.g-item:hover img{transform:scale(1.12) rotate(.6deg)}
+.g-item figcaption{position:absolute;inset:auto 0 0 0;padding:26px 14px 11px;background:linear-gradient(transparent,rgba(10,3,20,.92));font-weight:800;font-size:14px;opacity:0;transform:translateY(8px);transition:.25s}
+.g-item figcaption span{display:block;color:var(--lav);font-size:12px;font-weight:600}
+.g-item:hover figcaption{opacity:1;transform:none}
+.g-item.dim{opacity:.18;filter:grayscale(.7)}.g-item.hit{outline:2px solid var(--lime);outline-offset:-2px}
+/* FAMILIES */
+.fam{padding:0;overflow:hidden}.fam img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
+.fam .fam-body{padding:24px 26px 28px}.fam b{color:var(--lav)}
+.fam .fam-tag{display:inline-block;margin-bottom:10px;padding:4px 12px;border-radius:999px;border:1px solid var(--line);color:var(--violet2);font-size:12px;font-weight:800;letter-spacing:.1em}
+/* EYES */
+.eye-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.chip{padding:10px 19px;border:1px solid var(--line);border-radius:999px;background:var(--panel);color:var(--lav);font-size:15px;cursor:pointer;transition:.2s;font-family:inherit}
+.chip:hover{border-color:var(--violet);color:#fff}.chip.active{background:var(--violet);color:#fff;border-color:var(--violet);box-shadow:0 8px 26px rgba(139,92,255,.5)}
+.eye-note{margin-top:16px;color:var(--muted);font-size:15px;min-height:24px}
+.rarity{margin-top:38px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.r-row{margin-bottom:18px}.r-row .r-head{display:flex;justify-content:space-between;font-size:15px;margin-bottom:7px}.r-row .r-head span{color:var(--muted)}
+.r-bar{height:13px;border-radius:999px;background:#150829;border:1px solid var(--line);overflow:hidden}
+.r-fill{height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,var(--violet),var(--pink));transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
+.inview .r-fill{width:var(--w)}
+/* STAGES */
+.split{margin-top:38px}
+.split-bar{display:flex;height:74px;border-radius:20px;overflow:hidden;border:1px solid var(--line);box-shadow:0 22px 50px rgba(0,0,0,.45)}
+.split-team{width:4.5%;min-width:64px;background:linear-gradient(135deg,#4a1d96,#6d28ff);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:14px}
+.split-public{flex:1;background:linear-gradient(135deg,var(--violet),var(--pink));display:flex;align-items:center;justify-content:center;font-weight:900;font-size:clamp(16px,2.6vw,24px);color:#fff}
+.split-legend{display:flex;justify-content:space-between;gap:16px;margin-top:14px;color:var(--muted);font-size:15px;flex-wrap:wrap}
+.split-legend b{color:#fff}
+.stage-cards{display:grid;grid-template-columns:1fr 1.6fr;gap:16px;margin-top:26px}
+.stage-cards .big{font-size:52px;font-weight:900;line-height:1}
+/* DASHBOARD */
+.dash{margin-top:38px;background:linear-gradient(160deg,#2c1560,var(--panel) 55%);border:1px solid var(--violet);border-radius:26px;padding:34px;box-shadow:0 30px 80px rgba(0,0,0,.55),0 0 60px rgba(139,92,255,.28);display:grid;grid-template-columns:1.05fr .95fr;gap:36px}
+.dash h3{font-size:26px;margin-bottom:8px}.dash .sub{color:var(--muted)}
+.count{display:grid;grid-template-columns:repeat(4,1fr);gap:11px;margin-top:24px}
+.count div{background:rgba(13,5,24,.72);border:1px solid var(--line);border-radius:16px;padding:16px 6px;text-align:center}
+.count b{display:block;font-size:clamp(24px,3.4vw,36px);font-variant-numeric:tabular-nums}.count span{color:var(--muted);font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+table{width:100%;border-collapse:collapse;background:rgba(13,5,24,.55);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+th,td{padding:15px 19px;text-align:left;border-bottom:1px solid rgba(69,37,120,.6)}th{color:var(--muted);font-weight:600;width:36%}td{font-weight:800;color:#fff}
+tr:last-child th,tr:last-child td{border-bottom:none}
+.copy-row{display:flex;gap:12px;margin-top:20px;flex-wrap:wrap;align-items:center}
+#copy-note{color:var(--lime);font-size:14px;font-weight:700}
+/* FAQ / FOOTER */
+details{background:var(--panel);border:1px solid var(--line);border-radius:17px;padding:22px 26px;margin-top:12px;transition:.2s}
+details[open]{border-color:var(--violet)}
+summary{cursor:pointer;font-weight:800;font-size:18px;list-style:none}summary::-webkit-details-marker{display:none}
+summary::after{content:"+";float:right;color:var(--violet2);font-size:25px;line-height:1}details[open] summary::after{content:"–"}
+details p{color:var(--muted);margin-top:12px}details a{color:var(--lav);text-decoration:underline}
+footer{border-top:1px solid var(--line);padding:60px 0 42px;text-align:center;color:var(--muted);background:radial-gradient(700px 300px at 50% 0,rgba(139,92,255,.22),transparent)}
+footer img{width:70px;height:70px;border-radius:18px;margin-bottom:16px;border:1px solid var(--line)}
+footer .links{display:flex;justify-content:center;gap:28px;flex-wrap:wrap;margin:18px 0}footer .links a:hover{color:#fff}
+/* LIGHTBOX + REVEAL */
+.lightbox{position:fixed;inset:0;z-index:90;background:rgba(8,2,16,.93);display:none;align-items:center;justify-content:center;padding:24px;backdrop-filter:blur(8px)}
+.lightbox.open{display:flex}.lightbox img{max-width:min(88vw,640px);max-height:82vh;border-radius:24px;border:1px solid var(--violet);box-shadow:0 40px 100px rgba(0,0,0,.7),0 0 70px rgba(139,92,255,.45)}
+.lightbox .close{position:absolute;top:20px;right:24px;background:var(--panel);color:#fff;border:1px solid var(--line);width:48px;height:48px;border-radius:50%;font-size:22px;cursor:pointer}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}.reveal.inview{opacity:1;transform:none}
+@media(max-width:920px){.hero-grid{grid-template-columns:1fr}.float-stage{min-height:430px}.stats{grid-template-columns:repeat(2,1fr)}.grid3{grid-template-columns:1fr}.gallery{grid-template-columns:repeat(3,1fr)}.rarity,.dash,.stage-cards{grid-template-columns:1fr}.nav-links{display:none}.split-team{min-width:56px}}
+@media(max-width:520px){.gallery{grid-template-columns:repeat(2,1fr)}.float-stage{min-height:360px}.count{grid-template-columns:repeat(4,1fr);gap:7px}.dash{padding:24px}}
+</style></head><body>
+<nav><div class="wrap nav-in">
+<a class="brand" href="#top"><img src="logo.png" alt="RELICFOLK logo">RELICFOLK</a>
+<div class="nav-links"><a href="#beings">The Beings</a><a href="#collection">Collection</a><a href="#families">Families</a><a href="#eyes">Eyes</a><a href="#stages">Stages</a><a href="#mint">Mint</a><a href="#faq">FAQ</a></div>
+<a class="btn btn-solid" href="#mint">Mint details</a></div></nav>
+
+<header class="hero" id="top"><div class="wrap hero-grid">
+<div>
+<span class="badge"><span class="dot"></span> MINT 24 DECEMBER 2026 · 15:30 UTC · INK · PUBLIC 1,061</span>
+<h1>Ancient beings.<br><span class="grad">Claimed, not collected.</span></h1>
+<p><b>1,111 ancient relic beings</b> on Ink. Weird forms, different materials, one purple sky. A teapot, a door, a lighthouse, an ice cream — objects that were buried, and woke up wearing somebody else's coat.</p>
+<div class="hero-cta"><a class="btn btn-solid" href="https://opensea.io/collection/relicfolkink" target="_blank" rel="noopener">Mint on OpenSea ↗</a><a class="btn btn-ghost" href="#collection">See the beings ↓</a></div>
+<div class="hero-meta">SUPPLY 1,111 · PRICE 0.000065 ETH · TEAM 50 · PUBLIC 1,061 · NO ALLOWLIST</div>
+</div>
+<div class="float-stage" aria-hidden="true">
+<div class="f-card f1"><img src="purple-assets/nft-1.webp" alt=""></div>
+<div class="f-card f2"><img src="purple-assets/nft-6.webp" alt=""></div>
+<div class="f-card f3"><img src="purple-assets/nft-12.webp" alt=""></div>
+<span class="f-tag t1">🟣 One purple sky</span><span class="f-tag t2">👁 Eyes never repeat</span>
+</div>
+</div></header>
+
+<div class="marquee"><div class="marquee-track"><span>1,111 BEINGS ✦ INK ✦ ONE PURPLE SKY ✦ CLAIMED, NOT COLLECTED ✦ MINT 24 DECEMBER 2026 · 15:30 UTC ✦ 0.000065 ETH ✦ PUBLIC 1,061 ✦ NO ALLOWLIST ✦ 1,111 BEINGS ✦ INK ✦ ONE PURPLE SKY ✦ CLAIMED, NOT COLLECTED ✦ MINT 24 DECEMBER 2026 · 15:30 UTC ✦ 0.000065 ETH ✦ PUBLIC 1,061 ✦ NO ALLOWLIST</span><span>1,111 BEINGS ✦ INK ✦ ONE PURPLE SKY ✦ CLAIMED, NOT COLLECTED ✦ MINT 24 DECEMBER 2026 · 15:30 UTC ✦ 0.000065 ETH ✦ PUBLIC 1,061 ✦ NO ALLOWLIST ✦ 1,111 BEINGS ✦ INK ✦ ONE PURPLE SKY ✦ CLAIMED, NOT COLLECTED ✦ MINT 24 DECEMBER 2026 · 15:30 UTC ✦ 0.000065 ETH ✦ PUBLIC 1,061 ✦ NO ALLOWLIST</span></div></div>
+
+<div class="wrap stats">
+<div class="stat reveal"><b data-count="1111">0</b><span>Ancient relic beings</span></div>
+<div class="stat reveal"><b data-count="6">0</b><span>Material families</span></div>
+<div class="stat reveal"><b data-count="1061">0</b><span>Public mint · open to everyone</span></div>
+<div class="stat reveal"><b>0.000065 ETH</b><span>Mint price · Ink</span></div>
+</div>
+
+<section id="beings"><div class="wrap">
+<div class="sec-tag">// 01 — THE BEINGS</div><h2 class="reveal">What the ground kept</h2>
+<p class="lead reveal">Long before the purple sky, they were ordinary things. Buried, forgotten, left in the dark for a hundred years. Then the ground gave them back — changed. Every being is a different form and a different material, waking slowly into a world that no longer remembers them.</p>
+<div class="grid3">
+<div class="card reveal"><div class="num">CHAPTER I</div><h3>What the Ground Kept</h3><p>Teapots, doors, clocks, bottles, chests. The earth held them the way it holds seeds — quietly, and for longer than anyone meant.</p></div>
+<div class="card reveal"><div class="num">CHAPTER II</div><h3>The Slow Waking</h3><p>First an eye opened where no eye should be. Then another. They rose wearing the coats of whoever buried them, and they did not ask permission.</p></div>
+<div class="card reveal"><div class="num">CHAPTER III</div><h3>Claimed, Not Collected</h3><p>You do not collect a relic. A relic claims you. Choose your family well — they are already choosing back.</p></div>
+</div>
+<div class="banner-band reveal"><img src="banner-purple.png" alt="RELICFOLK beings under a purple sky"></div>
+</div></section>
+
+<section id="collection"><div class="wrap">
+<div class="sec-tag">// 02 — THE COLLECTION</div><h2 class="reveal">Weird forms. Different materials.</h2>
+<p class="lead reveal">No two beings share a silhouette. Every head is an object with a past, every outfit a leftover life, every pair of eyes a different kind of waking. Tap any being to meet it up close.</p>
+<div class="gallery" id="gallery"><figure class="g-item reveal" data-eye="single"><img src="purple-assets/nft-1.webp" alt="Relic being 1" loading="lazy"><figcaption>Being #001<span>Tap to enlarge</span></figcaption></figure><figure class="g-item reveal" data-eye="slits"><img src="purple-assets/nft-2.webp" alt="Relic being 2" loading="lazy"><figcaption>Being #002<span>Tap to enlarge</span></figcaption></figure><figure class="g-item reveal" data-eye="spiral"><img src="purple-assets/nft-3.webp" alt="Relic being 3" loading="lazy"><figcaption>Being #003<span>Tap to enlarge</span></figcaption></figure><figure class="g-item reveal" data-eye="x"><img src="purple-assets/nft-4.webp" alt="Relic being 4" loading="lazy"><figcaption>Being #004<span>Tap to enlarge</span></figcaption></figure><figure class="g-item reveal" data-eye="closed"><img src="purple-assets/nft-5.webp" alt="Relic being 5" loading="lazy"><figcaption>Being #005<span>Tap to enlarge</span></figcaption></figure><figure class="g-item reveal" data-eye="dots"><img src="purple-assets/nft-6.webp" alt="Relic being 6" loading="lazy"><figcaption>Being #006<span>Tap to enlarge</span></figcaption></figure><figure class="g-item reveal" data-eye="wink"><img src="purple-assets/nft-7.webp" alt="Relic being 7" loading="lazy"><figcaption>Being #007<span>Tap to enlarge</span></figcaption></figure><figure class="g-item reveal" data-eye="side"><img src="purple-assets/nft-8.webp" alt="Relic being 8" loading="lazy"><figcaption>Being #008<span>Tap to enlarge</span></figcaption></figure><figure class="g-item reveal" data-eye="three"><img src="purple-assets/nft-9.webp" alt="Relic being 9" loading="lazy"><figcaption>Being #009<span>Tap to enlarge</span></figcaption></figure><figure class="g-item reveal" data-eye="four"><img src="purple-assets/nft-10.webp" alt="Relic being 10" loading="lazy"><figcaption>Being #010<span>Tap to enlarge</span></figcaption></figure><figure class="g-item reveal" data-eye="heart"><img src="purple-assets/nft-11.webp" alt="Relic being 11" loading="lazy"><figcaption>Being #011<span>Tap to enlarge</span></figcaption></figure><figure class="g-item reveal" data-eye="star"><img src="purple-assets/nft-12.webp" alt="Relic being 12" loading="lazy"><figcaption>Being #012<span>Tap to enlarge</span></figcaption></figure><figure class="g-item reveal" data-eye="hollow"><img src="purple-assets/nft-13.webp" alt="Relic being 13" loading="lazy"><figcaption>Being #013<span>Tap to enlarge</span></figcaption></figure><figure class="g-item reveal" data-eye="single"><img src="purple-assets/nft-14.webp" alt="Relic being 14" loading="lazy"><figcaption>Being #014<span>Tap to enlarge</span></figcaption></figure><figure class="g-item reveal" data-eye="slits"><img src="purple-assets/nft-15.webp" alt="Relic being 15" loading="lazy"><figcaption>Being #015<span>Tap to enlarge</span></figcaption></figure><figure class="g-item reveal" data-eye="spiral"><img src="purple-assets/nft-16.webp" alt="Relic being 16" loading="lazy"><figcaption>Being #016<span>Tap to enlarge</span></figcaption></figure><figure class="g-item reveal" data-eye="x"><img src="purple-assets/nft-17.webp" alt="Relic being 17" loading="lazy"><figcaption>Being #017<span>Tap to enlarge</span></figcaption></figure><figure class="g-item reveal" data-eye="closed"><img src="purple-assets/nft-18.webp" alt="Relic being 18" loading="lazy"><figcaption>Being #018<span>Tap to enlarge</span></figcaption></figure><figure class="g-item reveal" data-eye="dots"><img src="purple-assets/nft-19.webp" alt="Relic being 19" loading="lazy"><figcaption>Being #019<span>Tap to enlarge</span></figcaption></figure><figure class="g-item reveal" data-eye="wink"><img src="purple-assets/nft-20.webp" alt="Relic being 20" loading="lazy"><figcaption>Being #020<span>Tap to enlarge</span></figcaption></figure><figure class="g-item reveal" data-eye="side"><img src="purple-assets/nft-21.webp" alt="Relic being 21" loading="lazy"><figcaption>Being #021<span>Tap to enlarge</span></figcaption></figure><figure class="g-item reveal" data-eye="three"><img src="purple-assets/nft-22.webp" alt="Relic being 22" loading="lazy"><figcaption>Being #022<span>Tap to enlarge</span></figcaption></figure><figure class="g-item reveal" data-eye="four"><img src="purple-assets/nft-23.webp" alt="Relic being 23" loading="lazy"><figcaption>Being #023<span>Tap to enlarge</span></figcaption></figure><figure class="g-item reveal" data-eye="heart"><img src="purple-assets/nft-24.webp" alt="Relic being 24" loading="lazy"><figcaption>Being #024<span>Tap to enlarge</span></figcaption></figure><figure class="g-item reveal" data-eye="star"><img src="purple-assets/nft-25.webp" alt="Relic being 25" loading="lazy"><figcaption>Being #025<span>Tap to enlarge</span></figcaption></figure><figure class="g-item reveal" data-eye="hollow"><img src="purple-assets/nft-26.webp" alt="Relic being 26" loading="lazy"><figcaption>Being #026<span>Tap to enlarge</span></figcaption></figure><figure class="g-item reveal" data-eye="single"><img src="purple-assets/nft-27.webp" alt="Relic being 27" loading="lazy"><figcaption>Being #027<span>Tap to enlarge</span></figcaption></figure><figure class="g-item reveal" data-eye="slits"><img src="purple-assets/nft-28.webp" alt="Relic being 28" loading="lazy"><figcaption>Being #028<span>Tap to enlarge</span></figcaption></figure><figure class="g-item reveal" data-eye="spiral"><img src="purple-assets/nft-29.webp" alt="Relic being 29" loading="lazy"><figcaption>Being #029<span>Tap to enlarge</span></figcaption></figure><figure class="g-item reveal" data-eye="x"><img src="purple-assets/nft-30.webp" alt="Relic being 30" loading="lazy"><figcaption>Being #030<span>Tap to enlarge</span></figcaption></figure></div>
+</div></section>
+
+<section id="families"><div class="wrap">
+<div class="sec-tag">// 03 — FAMILIES</div><h2 class="reveal">What they are made of. And why.</h2>
+<p class="lead reveal">Six families woke under the purple sky. Each is made of something the world threw away — and each woke for a reason.</p>
+<div class="grid3">
+<div class="card fam reveal"><img src="purple-assets/nft-31.webp" alt="Kiln family being"><div class="fam-body"><span class="fam-tag">FAMILY 01</span><h3>Kiln</h3><p><b>Made of</b> fired clay, cracked porcelain and old glaze. <b>Why they woke:</b> they held tea for the dead, and the dead never said thank you.</p></div></div>
+<div class="card fam reveal"><img src="purple-assets/nft-32.webp" alt="Stone family being"><div class="fam-body"><span class="fam-tag">FAMILY 02</span><h3>Stone</h3><p><b>Made of</b> mossy statue rock, castle brick and river stone. <b>Why they woke:</b> they watched a thousand years pass and finally wanted to walk.</p></div></div>
+<div class="card fam reveal"><img src="purple-assets/nft-33.webp" alt="Wax and Flame family being"><div class="fam-body"><span class="fam-tag">FAMILY 03</span><h3>Wax &amp; Flame</h3><p><b>Made of</b> candle wax, lantern glass and held breath. <b>Why they woke:</b> their light was never put out — it was only waiting.</p></div></div>
+<div class="card fam reveal"><img src="purple-assets/nft-34.webp" alt="Amber and Glass family being"><div class="fam-body"><span class="fam-tag">FAMILY 04</span><h3>Amber &amp; Glass</h3><p><b>Made of</b> potion glass, fishbowls, snow globes and trapped summers. <b>Why they woke:</b> something inside them was still alive.</p></div></div>
+<div class="card fam reveal"><img src="purple-assets/nft-35.webp" alt="Metal and Bone family being"><div class="fam-body"><span class="fam-tag">FAMILY 05</span><h3>Metal &amp; Bone</h3><p><b>Made of</b> brass, iron, old keys and older bones. <b>Why they woke:</b> every lock they ever guarded has rusted open.</p></div></div>
+<div class="card fam reveal"><img src="purple-assets/nft-36.webp" alt="The Unnamed family being"><div class="fam-body"><span class="fam-tag">FAMILY 06</span><h3>The Unnamed</h3><p><b>Made of</b> whatever was left when the names ran out. <b>Why they woke:</b> nobody knows. That is exactly why they are rare.</p></div></div>
+</div></div></section>
+
+<section id="eyes"><div class="wrap">
+<div class="sec-tag">// 04 — EYES &amp; RARITY</div><h2 class="reveal">The eyes tell you how they woke</h2>
+<p class="lead reveal">Eyes are the signature trait of every being — never the same twice in spirit. Hollow glowing eyes woke angry. Closed eyes are still dreaming. The rarest eyes are the ones that should not exist at all. Tap an eye type to spot it in the gallery above.</p>
+<div class="eye-row" id="eye-row">
+<button class="chip" data-eye="hollow">Hollow glow</button><button class="chip" data-eye="single">Single eye</button><button class="chip" data-eye="slits">Sleepy slits</button><button class="chip" data-eye="spiral">Spiral</button><button class="chip" data-eye="x">Crossed X</button><button class="chip" data-eye="closed">Closed dreamer</button><button class="chip" data-eye="dots">Static dots</button><button class="chip" data-eye="wink">Wink</button><button class="chip" data-eye="side">Side-eye</button><button class="chip" data-eye="three">Three eyes</button><button class="chip" data-eye="four">Four eyes</button><button class="chip" data-eye="heart">Heart · rare</button><button class="chip" data-eye="star">Star · rare</button>
+</div>
+<p class="eye-note" id="eye-note">Every eye type wakes differently. Pick one.</p>
+<div class="rarity">
+<div class="card reveal" id="rarity-card"><div class="num">EYE RARITY</div><h3>How rare is the waking?</h3>
+<div class="r-row"><div class="r-head"><b>Everyday eyes</b><span>hollow glow · slits · closed</span></div><div class="r-bar"><div class="r-fill" style="--w:88%"></div></div></div>
+<div class="r-row"><div class="r-head"><b>Uncommon eyes</b><span>single · wink · side-eye · dots</span></div><div class="r-bar"><div class="r-fill" style="--w:56%"></div></div></div>
+<div class="r-row"><div class="r-head"><b>Rare eyes</b><span>spiral · crossed X · three eyes</span></div><div class="r-bar"><div class="r-fill" style="--w:30%"></div></div></div>
+<div class="r-row"><div class="r-head"><b>Impossible eyes</b><span>four eyes · heart · star</span></div><div class="r-bar"><div class="r-fill" style="--w:13%"></div></div></div>
+</div>
+<div class="card reveal"><div class="num">TRAITS</div><h3>What makes a being rare?</h3>
+<p style="margin-bottom:14px"><b style="color:var(--lav)">Form</b> — teapot, door, clock, chest, mushroom, lighthouse. The object each being used to be.</p>
+<p style="margin-bottom:14px"><b style="color:var(--lav)">Family &amp; material</b> — Kiln, Stone, Wax &amp; Flame, Amber &amp; Glass, Metal &amp; Bone, or The Unnamed.</p>
+<p><b style="color:var(--lav)">Eyes, outfit &amp; sky</b> — eye type, expression, coat, scarf and purple shade combine into each being's rarity.</p></div>
+</div></div></section>
+
+<section id="stages"><div class="wrap">
+<div class="sec-tag">// 05 — STAGES</div><h2 class="reveal">50 for the team. The rest is public.</h2>
+<p class="lead reveal">Simple and open. 50 beings are reserved for the team who dug them up. Every other being mints in public on Ink — open to everyone, no allowlist, no gate.</p>
+<div class="split reveal">
+<div class="split-bar"><div class="split-team">50</div><div class="split-public">PUBLIC · 1,061</div></div>
+<div class="split-legend"><span><b>Team 50</b> reserved</span><span><b>Public 1,061</b> open to everyone</span><span>Total supply <b>1,111</b></span></div>
+</div>
+<div class="stage-cards">
+<div class="card reveal"><div class="num">STAGE 01 · TEAM</div><div class="big">50</div><p>Reserved for the team. The first hands that touched the soil keep the first beings that rose from it.</p></div>
+<div class="card reveal"><div class="num">STAGE 02 · PUBLIC</div><div class="big">1,061</div><p>Open to everyone on Ink at 0.000065 ETH. No allowlist, no application, no gate — when the waking opens on 24 December 2026, the beings claim whoever shows up.</p></div>
+</div></div></section>
+
+<section id="mint"><div class="wrap">
+<div class="sec-tag">// 06 — MINT DASHBOARD</div><h2 class="reveal">The waking, in numbers</h2>
+<div class="dash reveal">
+<div>
+<h3>Countdown to the waking</h3>
+<p class="sub">Mint opens <b style="color:#fff">24 December 2026 · 15:30 UTC</b> on Ink. Public 1,061 · 0.000065 ETH · open to everyone.</p>
+<div class="count"><div><b id="cd-d">--</b><span>Days</span></div><div><b id="cd-h">--</b><span>Hours</span></div><div><b id="cd-m">--</b><span>Minutes</span></div><div><b id="cd-s">--</b><span>Seconds</span></div></div>
+<div class="copy-row"><a class="btn btn-solid" href="https://opensea.io/collection/relicfolkink" target="_blank" rel="noopener">Mint on OpenSea ↗</a><button class="btn btn-ghost" id="copy-btn" type="button">Copy mint details</button><a class="btn btn-ghost" href="https://x.com/RelicFolkClub" target="_blank" rel="noopener">Follow @RelicFolkClub</a><span class="copy-note">$FOLKI CA: 0xB1feC768C3113549dEC6De2F4b79f44b84ec0168</span><span id="copy-note"></span></div>
+</div>
+<table>
+<tr><th>Collection</th><td>RELICFOLK — ancient relic beings</td></tr>
+<tr><th>Chain</th><td>Ink</td></tr>
+<tr><th>Supply</th><td>1,111</td></tr>
+<tr><th>Mint date</th><td>24 December 2026 · 15:30 UTC</td></tr>
+<tr><th>Mint price</th><td>0.000065 ETH</td></tr>
+<tr><th>Stages</th><td>Team 50 reserved · Public 1,061 open to everyone</td></tr>
+<tr><th>Allowlist</th><td>None — public for everyone</td></tr>
+<tr><th>Families</th><td>Kiln · Stone · Wax &amp; Flame · Amber &amp; Glass · Metal &amp; Bone · The Unnamed</td></tr>
+<tr><th>Website</th><td>relicfolk.xyz</td></tr>
+</table>
+</div></div></section>
+
+<section id="faq"><div class="wrap">
+<div class="sec-tag">// 07 — FAQ</div><h2 class="reveal">Questions from the surface</h2>
+<details open><summary>What is RELICFOLK?</summary><p>RELICFOLK is a collection of 1,111 ancient relic beings on Ink — weird forms, different materials, one purple sky. Objects that were buried, and woke up.</p></details>
+<details><summary>When is the mint, and what does it cost?</summary><p>Mint opens 24 December 2026 at 15:30 UTC, priced at 0.000065 ETH on Ink.</p></details>
+<details><summary>How does minting work?</summary><p>50 beings are reserved for the team. The remaining 1,061 mint in public on Ink — open to everyone, no allowlist. Show up when the waking opens and a being claims you.</p></details>
+<details><summary>Which family should I choose?</summary><p>The one that claims you. Kiln for the patient, Stone for the watchers, Wax &amp; Flame for the warm-hearted, Amber &amp; Glass for the keepers, Metal &amp; Bone for the guardians, The Unnamed for the brave.</p></details>
+<details><summary>What makes a being rare?</summary><p>Form, family and material, eye type, outfit and purple sky shade combine into each being's rarity. Impossible eyes — four eyes, heart, star — are the rarest waking of all.</p></details>
+<details><summary>Where do I follow updates?</summary><p>On X at <a href="https://x.com/RelicFolkClub" target="_blank" rel="noopener">@RelicFolkClub</a> and here at relicfolk.xyz.</p></details>
+</div></section>
+
+<footer><div class="wrap">
+<img src="pfp-purple.png" alt="RELICFOLK being">
+<div class="brand" style="justify-content:center">RELICFOLK</div>
+<div class="links"><a href="#beings">The Beings</a><a href="#collection">Collection</a><a href="#families">Families</a><a href="#eyes">Eyes</a><a href="#stages">Stages</a><a href="#mint">Mint</a><a href="https://x.com/RelicFolkClub" target="_blank" rel="noopener">X</a></div>
+<p>RELICFOLK · Claimed, not collected. · Ink · relicfolk.xyz</p>
+</div></footer>
+
+<div class="lightbox" id="lightbox"><button class="close" id="lb-close" aria-label="Close">✕</button><img id="lb-img" src="" alt="Relic being enlarged"></div>
+
+<script>
+// Reveal on scroll
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('inview');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+// Animated counters
+document.querySelectorAll('[data-count]').forEach(el=>{
+  const target=+el.dataset.count;const obs=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;obs.disconnect();
+  const t0=performance.now();const tick=t=>{const p=Math.min((t-t0)/1400,1);el.textContent=Math.round(target*(1-Math.pow(1-p,3))).toLocaleString('en-US');if(p<1)requestAnimationFrame(tick)};requestAnimationFrame(tick)}),{threshold:.4});obs.observe(el);
+});
+// Countdown to 24 Dec 2026 15:30 UTC
+const target=Date.UTC(2026,11,24,15,30,0);
+function pad(n){return String(n).padStart(2,'0')}
+function countdown(){let d=Math.max(0,target-Date.now());const days=Math.floor(d/864e5);d%=864e5;const h=Math.floor(d/36e5);d%=36e5;const m=Math.floor(d/6e4);const s=Math.floor(d%6e4/1e3);
+document.getElementById('cd-d').textContent=pad(days);document.getElementById('cd-h').textContent=pad(h);document.getElementById('cd-m').textContent=pad(m);document.getElementById('cd-s').textContent=pad(s);}
+countdown();setInterval(countdown,1000);
+// Lightbox
+const lb=document.getElementById('lightbox'),lbImg=document.getElementById('lb-img');
+document.querySelectorAll('.g-item').forEach(f=>f.addEventListener('click',()=>{lbImg.src=f.querySelector('img').src;lb.classList.add('open')}));
+document.getElementById('lb-close').addEventListener('click',()=>lb.classList.remove('open'));
+lb.addEventListener('click',e=>{if(e.target===lb)lb.classList.remove('open')});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('open')});
+// Eye filter highlight
+const notes={hollow:'Hollow glow — woke angry, watching everything.',single:'Single eye — one eye was enough to wake.',slits:'Sleepy slits — still half inside the dream.',spiral:'Spiral — dizzy from a hundred years underground.',x:'Crossed X — knocked out by history, got up anyway.',closed:'Closed dreamer — awake, but refusing to look.',dots:'Static dots — tuned to a channel nobody broadcasts.',wink:'Wink — it knows something you do not.',side:'Side-eye — unimpressed by the surface world.',three:'Three eyes — one extra for the dark.',four:'Four eyes — impossible, and therefore rare.',heart:'Heart eyes — rare. It fell for the purple sky.',star:'Star eyes — rare. It woke up famous.'};
+document.querySelectorAll('#eye-row .chip').forEach(chip=>chip.addEventListener('click',()=>{
+  const eye=chip.dataset.eye;const was=chip.classList.contains('active');
+  document.querySelectorAll('#eye-row .chip').forEach(c=>c.classList.remove('active'));
+  document.querySelectorAll('.g-item').forEach(g=>g.classList.remove('dim','hit'));
+  if(was){document.getElementById('eye-note').textContent='Every eye type wakes differently. Pick one.';return}
+  chip.classList.add('active');
+  document.querySelectorAll('.g-item').forEach(g=>g.classList.add(g.dataset.eye===eye?'hit':'dim'));
+  document.getElementById('eye-note').textContent=notes[eye]+' Highlighted in the gallery above.';
+  document.getElementById('collection').scrollIntoView({behavior:'smooth'});
+}));
+// Copy mint details
+document.getElementById('copy-btn').addEventListener('click',async()=>{
+  const text='RELICFOLK — 1,111 ancient relic beings on Ink. Mint 24 December 2026 · 15:30 UTC · 0.000065 ETH. Team 50 reserved · Public 1,061 open to everyone, no allowlist. Mint https://opensea.io/collection/relicfolkink · relicfolk.xyz · @RelicFolkClub';
+  try{await navigator.clipboard.writeText(text);document.getElementById('copy-note').textContent='Copied ✓'}catch(e){document.getElementById('copy-note').textContent=text}
+});
+</script></body></html>
