@@ -10,17 +10,11 @@
 <meta property="og:title" content="RELICFOLK — Claimed, Not Collected">
 <meta property="og:description" content="Something is waking on Ink. 1,111 ancient relic beings. Weird forms, different materials, one purple sky.">
 <meta property="og:url" content="https://relicfolk.xyz/">
-<meta property="og:image" content="https://relicfolk.xyz/og.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="RELICFOLK beings under a purple sky">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@RelicFolkInk">
 <meta name="twitter:creator" content="@RelicFolkInk">
 <meta name="twitter:title" content="RELICFOLK — Claimed, Not Collected">
 <meta name="twitter:description" content="Something is waking on Ink. 1,111 ancient relic beings. Weird forms, different materials, one purple sky.">
-<meta name="twitter:image" content="https://relicfolk.xyz/og.png">
-<meta name="twitter:image:alt" content="RELICFOLK beings under a purple sky">
 <meta name="theme-color" content="#7c3aed">
 <link rel="icon" href="pfp-purple.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -155,8 +149,7 @@ footer a{color:#e9d5ff;font-weight:700}
 <section id="beings" class="reveal">
   <div class="sec-tag">// 02 — The Beings</div>
   <h2>Weird forms.<br>Different materials.</h2>
-  <p class="lead">No two beings share a silhouette. Every head is an object with a past, every outfit a leftover life, every pair of eyes a different kind of waking. They hide behind the blur. Hover — if you dare — to see them wake.</p>
-  <div class="gallery" id="gallery"></div>
+  <p class="lead">No two beings share a silhouette. Every head is an object with a past, every outfit a leftover life, every pair of eyes a different kind of waking. They are not shown yet. The dark keeps them — for now.</p>
 </section>
 
 <section id="families" class="reveal">
@@ -193,19 +186,10 @@ footer a{color:#e9d5ff;font-weight:700}
   <p style="margin-top:14px">Claimed, not collected. ✦ <a href="https://x.com/RelicFolkInk" target="_blank" rel="noopener">@RelicFolkInk</a> ✦ relicfolk.xyz</p>
 </footer>
 </main>
-<div id="modal"><img alt="RELICFOLK being"><span></span></div>
 <script>
 const mq=document.getElementById('mq');
 const words='1,111 BEINGS ✦ INK ✦ ONE PURPLE SKY ✦ CLAIMED, NOT COLLECTED ✦ WEIRD FORMS ✦ DIFFERENT MATERIALS ✦ ';
 mq.innerHTML='<span>'+words.repeat(3)+'</span><span>'+words.repeat(3)+'</span>';
-const gal=document.getElementById('gallery');
-for(let i=1;i<=12;i++){
-  const f=document.createElement('figure');
-  f.innerHTML='<img loading="lazy" src="purple-assets/nft-'+i+'.webp" alt="RELICFOLK being"><figcaption>Being · Ink</figcaption>';
-  f.onclick=()=>{const m=document.getElementById('modal');m.querySelector('img').src='purple-assets/nft-'+i+'.webp';m.querySelector('span').textContent='RELICFOLK ✦ INK';m.classList.add('open')};
-  gal.appendChild(f);
-}
-document.getElementById('modal').onclick=e=>e.currentTarget.classList.remove('open');
 const fams=[
  ['Kiln',31,'fired clay, cracked porcelain and old glaze','they held tea for the dead, and the dead never said thank you.'],
  ['Stone',32,'mossy statue rock, castle brick and river stone','they watched a thousand years pass and finally wanted to walk.'],
@@ -214,12 +198,7 @@ const fams=[
  ['Metal & Bone',35,'brass, iron, old keys and older bones','every lock they ever guarded has rusted open.'],
  ['The Unnamed',36,'whatever was left when the names ran out','nobody knows. That is exactly why they are rare.']];
 document.getElementById('famgrid').innerHTML=fams.map((f,i)=>
- '<article class="card fam"><img loading="lazy" src="purple-assets/nft-'+f[1]+'.webp" alt="'+f[0]+' family being"><div class="num">FAMILY 0'+(i+1)+'</div><h3>'+f[0]+'</h3><p><b>Made of</b> '+f[2]+'. <b>Why they woke:</b> '+f[3]+'</p></article>').join('');
-document.getElementById('copy').onclick=async e=>{
-  try{await navigator.clipboard.writeText(document.getElementById('ca').textContent);e.target.textContent='Copied ✓';}
-  catch(_){e.target.textContent='Copy failed';}
-  setTimeout(()=>e.target.textContent='Copy CA',1800);
-};
+ '<article class="card fam"><div class="num">FAMILY 0'+(i+1)+'</div><h3>'+f[0]+'</h3><p><b>Made of</b> '+f[2]+'. <b>Why they woke:</b> '+f[3]+'</p></article>').join('');
 const title=document.getElementById('title');
 addEventListener('pointermove',e=>{
   const x=(e.clientX/innerWidth-.5)*14,y=(e.clientY/innerHeight-.5)*-10;
