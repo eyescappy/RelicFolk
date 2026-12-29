@@ -10,7 +10,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-:root{--ink:#7c3aed;--violet:#a855f7;--deep:#0b0218;--cream:#f5eedc;--mut:#c4b5fd}
+:root{--ink:#7c3aed;--violet:#a855f7;--deep:#04000d;--cream:#f5eedc;--mut:#c4b5fd}
 html{scroll-behavior:smooth}
 body{background:var(--deep);color:var(--cream);font-family:'Space Grotesk',sans-serif;overflow-x:hidden}
 #particles{position:fixed;inset:0;z-index:0;pointer-events:none}
@@ -23,7 +23,7 @@ nav .links{display:flex;gap:22px}
 nav .links a{color:var(--mut);text-decoration:none;font-weight:700;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase}
 nav .links a:hover{color:#fff;text-shadow:0 0 12px var(--violet)}
 @media(max-width:640px){nav .links a:not(:last-child){display:none}}
-.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:110px 5vw 60px;perspective:900px;background:radial-gradient(ellipse 80% 55% at 50% 38%,rgba(124,58,237,.5),transparent 65%)}
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:110px 5vw 60px;perspective:900px;background:radial-gradient(ellipse 62% 44% at 50% 36%,rgba(124,58,237,.34),transparent 62%)}
 .kicker{letter-spacing:.5em;text-transform:uppercase;color:var(--mut);font-size:.78rem;font-weight:700;margin-bottom:18px}
 .title3d{font-family:Cinzel,serif;font-weight:900;font-size:clamp(3rem,12.5vw,10.5rem);line-height:.95;letter-spacing:.02em;transform-style:preserve-3d;transition:transform .25s ease-out;
 background:linear-gradient(180deg,#fff8e6 0%,#f5eedc 34%,#c9a86a 52%,#f5eedc 68%,#8b6f47 100%);-webkit-background-clip:text;background-clip:text;color:transparent;
@@ -78,17 +78,29 @@ footer a{color:#e9d5ff;font-weight:700}
 #modal.open{display:flex}
 #modal img{max-width:min(560px,92vw);max-height:74vh;border-radius:22px;border:2px solid var(--violet);box-shadow:0 24px 70px rgba(124,58,237,.7)}
 #modal span{font-family:Cinzel,serif;letter-spacing:.3em;color:var(--mut)}
+
+.fog{position:fixed;inset:-20%;z-index:1;pointer-events:none;background:radial-gradient(ellipse 45% 26% at 28% 72%,rgba(124,58,237,.20),transparent 70%),radial-gradient(ellipse 40% 24% at 76% 30%,rgba(88,28,180,.18),transparent 70%);animation:fogdrift 16s ease-in-out infinite alternate;filter:blur(6px)}
+@keyframes fogdrift{from{transform:translateX(-3%) translateY(1%)}to{transform:translateX(3%) translateY(-2%)}}
+.vignette{position:fixed;inset:0;z-index:1;pointer-events:none;background:radial-gradient(ellipse 72% 62% at 50% 46%,transparent 52%,rgba(0,0,0,.82) 100%)}
+.hero-img{filter:brightness(.82) saturate(1.1)}
+.gallery img{filter:blur(7px) brightness(.62);transition:filter .55s}
+.gallery figure:hover img,.gallery figure:active img{filter:blur(0) brightness(1)}
+.eyes{display:flex;gap:16vw;justify-content:center;padding:26px 0 6px}
+.eyes i{display:block;width:clamp(54px,10vw,110px);height:clamp(16px,3vw,30px);background:#e800ff;border-radius:50% 50% 50% 50%/100% 100% 0 0;transform:rotate(-7deg);box-shadow:0 0 26px #e800ff,0 0 70px rgba(232,0,255,.65);animation:blink 5.2s infinite}
+.eyes i:last-child{transform:rotate(7deg) scaleX(-1)}
+@keyframes blink{0%,91%,100%{transform:rotate(-7deg) scaleY(1)}94%{transform:rotate(-7deg) scaleY(.08)}}
+.whisper{letter-spacing:.42em;text-transform:uppercase;color:#8b7bb8;font-size:.74rem;margin-top:22px}
 </style>
 </head>
 <body>
-<canvas id="particles"></canvas><div class="grain"></div>
+<canvas id="particles"></canvas><div class="fog"></div><div class="vignette"></div><div class="grain"></div>
 <nav>
   <a class="brand" href="#"><img src="pfp-purple.png" alt="RELICFOLK">RELICFOLK</a>
   <div class="links"><a href="#lore">Lore</a><a href="#beings">Beings</a><a href="#families">Families</a><a href="#folki">$FOLKI</a><a href="https://x.com/RelicFolkInk" target="_blank" rel="noopener">@RelicFolkInk ↗</a><a href="https://x.com/RelicFolkClub" target="_blank" rel="noopener">X ↗</a></div>
 </nav>
 <main>
 <header class="hero">
-  <div class="kicker">1,111 Beings ✦ Ink ✦ One Purple Sky</div>
+  <div class="eyes"><i></i><i></i></div><div class="kicker">Something is waking ✦ Ink ✦ One Purple Sky</div>
   <h1 class="title3d" id="title">RELICFOLK<span class="row2">CLAIMED, NOT COLLECTED</span></h1>
   <p>Ancient relic beings, buried for a hundred years, waking under one purple sky. Weird forms. Different materials. Every eye a different kind of waking.</p>
   <div class="cta"><a class="btn solid" href="#beings">Meet the beings</a><a class="btn ghost" href="https://x.com/RelicFolkInk" target="_blank" rel="noopener">Follow @RelicFolkInk</a></div>
@@ -99,7 +111,7 @@ footer a{color:#e9d5ff;font-weight:700}
     <div class="stat"><b>Ink</b><span>One purple sky</span></div>
     <div class="stat"><b>$FOLKI</b><span>The folk token</span></div>
   </div>
-</header>
+<div class="whisper">they are already choosing back</div></header>
 <div class="marquee"><div id="mq"></div></div>
 
 <section id="lore" class="reveal">
@@ -116,7 +128,7 @@ footer a{color:#e9d5ff;font-weight:700}
 <section id="beings" class="reveal">
   <div class="sec-tag">// 02 — The Beings</div>
   <h2>Weird forms.<br>Different materials.</h2>
-  <p class="lead">No two beings share a silhouette. Every head is an object with a past, every outfit a leftover life, every pair of eyes a different kind of waking. Tap any being to meet it up close.</p>
+  <p class="lead">No two beings share a silhouette. Every head is an object with a past, every outfit a leftover life, every pair of eyes a different kind of waking. They hide behind the blur. Hover — if you dare — to see them wake.</p>
   <div class="gallery" id="gallery"></div>
 </section>
 
