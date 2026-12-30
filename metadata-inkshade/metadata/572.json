@@ -1,0 +1,31 @@
+{
+  "name": "RELICFOLK #572",
+  "description": "Jester Hat \u2014 one of 1,111 ancient relic beings waking on Ink. Black ink silhouette, magenta eyes, one violet sky. Claimed, not collected.",
+  "image": "572.webp",
+  "attributes": [
+    {
+      "trait_type": "Form",
+      "value": "Jester Hat"
+    },
+    {
+      "trait_type": "Family",
+      "value": "Metal & Bone"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Magenta Glow"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Ink Violet"
+    },
+    {
+      "trait_type": "Style",
+      "value": "Inkshade"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Unique Form"
+    }
+  ]
+}

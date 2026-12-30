@@ -1,0 +1,19 @@
+{
+  "supply": 1111,
+  "unique_forms": 967,
+  "duplicate_concepts": 106,
+  "family_counts": {
+    "The Unnamed": 185,
+    "Stone": 185,
+    "Amber & Glass": 185,
+    "Kiln": 186,
+    "Wax & Flame": 185,
+    "Metal & Bone": 185
+  },
+  "rarity_counts": {
+    "Unique Form": 860,
+    "Echo": 164,
+    "Ancient Echo": 86,
+    "The Teapot King": 1
+  }
+}
