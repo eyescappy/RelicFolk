@@ -1,0 +1,26 @@
+name: Unzip 1111 forms
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract forms
+        run: |
+          mkdir -p forms
+          for z in relicfolk-1111-inkshade-part1.zip relicfolk-1111-inkshade-part2.zip relicfolk-1111-inkshade-part3.zip; do unzip -o "$z" -d forms; done
+          ls forms | wc -l
+      - name: Commit forms in batches of 50
+        run: |
+          git config user.name "eyescappy"
+          git config user.email "eyescappy@users.noreply.github.com"
+          mapfile -t files < <(ls forms | sort -t- -k2 -n)
+          total=${#files[@]}
+          for ((i=0;i<total;i+=50)); do
+            batch=("${files[@]:i:50}")
+            for f in "${batch[@]}"; do git add "forms/$f"; done
+            git commit -m "forms $((i+1))-$((i+${#batch[@]}))" || true
+          done
+          git push
